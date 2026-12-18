@@ -1596,21 +1596,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_WT_No_Flavo_18-40_5
+track 96h_WT_No_Flavo_18-34_5
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 WT No Flavo 18-40 5Prime
-longLabel 96h WT No Flavo 18-40 5Prime
+shortLabel Exp2 96h D-NT2 WT No Flavo 18-34 5Prime
+longLabel 96h WT No Flavo 18-34 5Prime
 
-track 96h_WT_No_Flavo_18-40_5_FW
-parent 96h_WT_No_Flavo_18-40_5
+track 96h_WT_No_Flavo_18-34_5_FW
+parent 96h_WT_No_Flavo_18-34_5
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-No-Flavo-18-40-5prime.bw
-longLabel Exp2 D-NT2 96h WT No Flavo 18-40 5Prime
-shortLabel Exp2 D-NT2 96h WT No Flavo 18-40 5Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-18-34-5prime-FW.bw
+longLabel Exp2 D-NT2 96h WT No Flavo 18-34 5Prime
+shortLabel Exp2 D-NT2 96h WT No Flavo 18-34 5Prime
 negateValues off
 color 0,0,0
 altColor 0,0,0
@@ -1620,21 +1620,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_WT_No_Flavo_bt40_5
+track 96h_WT_No_Flavo_bt34_5
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 WT No Flavo bt40 5Prime
-longLabel 96h WT No Flavo bt40 5Prime
+shortLabel Exp2 96h D-NT2 WT No Flavo bt34 5Prime
+longLabel 96h WT No Flavo bt34 5Prime
 
-track 96h_WT_No_Flavo_bt40_5_FW
-parent 96h_WT_No_Flavo_bt40_5
+track 96h_WT_No_Flavo_bt34_5_FW
+parent 96h_WT_No_Flavo_bt34_5
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-No-Flavo-bt40-5prime.bw
-longLabel Exp2 D-NT2 96h WT No Flavo >40 5Prime
-shortLabel Exp2 D-NT2 96h WT No Flavo >40 5Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-bt34-5prime-FW.bw
+longLabel Exp2 D-NT2 96h WT No Flavo >34 5Prime
+shortLabel Exp2 D-NT2 96h WT No Flavo >34 5Prime
 negateValues off
 color 0,0,0
 altColor 0,0,0
@@ -1644,21 +1644,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_TATAm_No_Flavo_18-40_5
+track 96h_TATAm_No_Flavo_18-34_5
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 TATAm No Flavo 18-40 5Prime
-longLabel 96h TATAm No Flavo 18-40 5Prime
+shortLabel Exp2 96h D-NT2 TATAm No Flavo 18-34 5Prime
+longLabel 96h TATAm No Flavo 18-34 5Prime
 
-track 96h_TATAm_No_Flavo_18-40_5_FW
-parent 96h_TATAm_No_Flavo_18-40_5
+track 96h_TATAm_No_Flavo_18-34_5_FW
+parent 96h_TATAm_No_Flavo_18-34_5
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-No-Flavo-18-40-5prime.bw
-longLabel Exp2 D-NT2 96h TATAm No Flavo 18-40 5Prime
-shortLabel Exp2 D-NT2 96h TATAm No Flavo 18-40 5Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-18-34-5prime-FW.bw
+longLabel Exp2 D-NT2 96h TATAm No Flavo 18-34 5Prime
+shortLabel Exp2 D-NT2 96h TATAm No Flavo 18-34 5Prime
 negateValues off
 color 0,0,0
 altColor 0,0,0
@@ -1668,21 +1668,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_TATAm_No_Flavo_bt40_5
+track 96h_TATAm_No_Flavo_bt34_5
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 TATAm No Flavo bt40 5Prime
-longLabel 96h TATAm No Flavo bt40 5Prime
+shortLabel Exp2 96h D-NT2 TATAm No Flavo bt34 5Prime
+longLabel 96h TATAm No Flavo bt34 5Prime
 
-track 96h_TATAm_No_Flavo_bt40_5_FW
-parent 96h_TATAm_No_Flavo_bt40_5
+track 96h_TATAm_No_Flavo_bt34_5_FW
+parent 96h_TATAm_No_Flavo_bt34_5
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-No-Flavo-bt40-5prime.bw
-longLabel Exp2 D-N2 96h TATAm No Flavo >40 5Prime
-shortLabel Exp2 D-N2 96h TATAm No Flavo >40 5Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-bt34-5prime-FW.bw
+longLabel Exp2 D-N2 96h TATAm No Flavo >34 5Prime
+shortLabel Exp2 D-N2 96h TATAm No Flavo >34 5Prime
 negateValues off
 color 0,0,0
 altColor 0,0,0
@@ -1692,21 +1692,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_WT_No_Flavo_18-40_3
+track 96h_WT_No_Flavo_18-34_3
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 WT No Flavo 18-40 3Prime
-longLabel 96h WT No Flavo 18-40 3Prime
+shortLabel Exp2 96h D-NT2 WT No Flavo 18-34 3Prime
+longLabel 96h WT No Flavo 18-34 3Prime
 
-track 96h_WT_No_Flavo-18-40_3_FW
-parent 96h_WT_No_Flavo_18-40_3
+track 96h_WT_No_Flavo-18-34_3_FW
+parent 96h_WT_No_Flavo_18-34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-virus-18-40-3prime-FW.bw
-longLabel Exp2 96h WT D-NT2 No Flavo 18-40 3Prime
-shortLabel Exp2 96h WT D-NT2 No Flavo 18-40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-18-34-3prime-FW.bw
+longLabel Exp2 96h WT D-NT2 No Flavo 18-34 3Prime
+shortLabel Exp2 96h WT D-NT2 No Flavo 18-34 3Prime
 negateValues off
 color 199,0,246  
 altColor 199,0,246  
@@ -1714,13 +1714,13 @@ alwaysZero on
 autoScale on
 maxHeightPixels 128:128:16
 
-track 96h_WT_No_Flavo_18-40_3_RV
-parent 96h_WT_No_Flavo_18-40_3
+track 96h_WT_No_Flavo_18-34_3_RV
+parent 96h_WT_No_Flavo_18-34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-virus-18-40-3prime-RV.bw
-longLabel Exp2 96h WT D-NT2 No Flavo 18-40 3Prime
-shortLabel Exp2 96h WT D-NT2 No Flavo 18-40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-18-34-3prime-RV.bw
+longLabel Exp2 96h WT D-NT2 No Flavo 18-34 3Prime
+shortLabel Exp2 96h WT D-NT2 No Flavo 18-34 3Prime
 negateValues on
 color 199,0,246  
 altColor 199,0,246  
@@ -1730,21 +1730,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_WT_No_Flavo_bt40_3
+track 96h_WT_No_Flavo_bt34_3
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 WT No Flavo bt40 3Prime
-longLabel 96h WT No Flavo bt40 3Prime
+shortLabel Exp2 96h D-NT2 WT No Flavo bt34 3Prime
+longLabel 96h WT No Flavo bt34 3Prime
 
-track 96h_WT_No_Flavo-bt40_3_FW
-parent 96h_WT_No_Flavo_bt40_3
+track 96h_WT_No_Flavo-bt34_3_FW
+parent 96h_WT_No_Flavo_bt34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-virus-bt40-3prime-FW.bw
-longLabel Exp2 96h WT D-NT2 No Flavo >40 3Prime
-shortLabel Exp2 96h WT D-NT2 No Flavo >40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-bt34-3prime-FW.bw
+longLabel Exp2 96h WT D-NT2 No Flavo >34 3Prime
+shortLabel Exp2 96h WT D-NT2 No Flavo >34 3Prime
 negateValues off
 color 199,0,246  
 altColor 199,0,246  
@@ -1752,13 +1752,13 @@ alwaysZero on
 autoScale on
 maxHeightPixels 128:128:16
 
-track 96h_WT_No_Flavo_bt40_3_RV
-parent 96h_WT_No_Flavo_bt40_3
+track 96h_WT_No_Flavo_bt34_3_RV
+parent 96h_WT_No_Flavo_bt34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-virus-bt40-3prime-RV.bw
-longLabel Exp2 96h WT D-NT2 No Flavo >40 3Prime
-shortLabel Exp2 96h WT D-NT2 No Flavo >40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-WT-96h-No-Flavo-bt34-3prime-RV.bw
+longLabel Exp2 96h WT D-NT2 No Flavo >34 3Prime
+shortLabel Exp2 96h WT D-NT2 No Flavo >34 3Prime
 negateValues on
 color 199,0,246  
 altColor 199,0,246  
@@ -1768,21 +1768,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_TATAm_No_Flavo_18-40_3
+track 96h_TATAm_No_Flavo_18-34_3
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 TATAm No Flavo 18-40 3Prime
-longLabel 96h TATAm No Flavo 18-40 3Prime
+shortLabel Exp2 96h D-NT2 TATAm No Flavo 18-34 3Prime
+longLabel 96h TATAm No Flavo 18-34 3Prime
 
-track 96h_TATAm_No_Flavo-18-40_3_FW
-parent 96h_TATAm_No_Flavo_18-40_3
+track 96h_TATAm_No_Flavo-18-34_3_FW
+parent 96h_TATAm_No_Flavo_18-34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-18-40-3prime-FW.bw
-longLabel Exp2 96h TATAm D-NT2 No Flavo 18-40 3Prime
-shortLabel Exp2 96h TATAm D-NT2 No Flavo 18-40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-18-34-3prime-FW.bw
+longLabel Exp2 96h TATAm D-NT2 No Flavo 18-34 3Prime
+shortLabel Exp2 96h TATAm D-NT2 No Flavo 18-34 3Prime
 negateValues off
 color 199,0,246  
 altColor 199,0,246  
@@ -1790,13 +1790,13 @@ alwaysZero on
 autoScale on
 maxHeightPixels 128:128:16
 
-track 96h_TATAm_No_Flavo_18-40_3_RV
-parent 96h_TATAm_No_Flavo_18-40_3
+track 96h_TATAm_No_Flavo_18-34_3_RV
+parent 96h_TATAm_No_Flavo_18-34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-18-40-3prime-RV.bw
-longLabel Exp2 96h TATAm D-NT2 No Flavo 18-40 3Prime
-shortLabel Exp2 96h TATAm D-NT2 No Flavo 18-40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-18-34-3prime-RV.bw
+longLabel Exp2 96h TATAm D-NT2 No Flavo 18-34 3Prime
+shortLabel Exp2 96h TATAm D-NT2 No Flavo 18-34 3Prime
 negateValues on
 color 199,0,246  
 altColor 199,0,246  
@@ -1806,21 +1806,21 @@ maxHeightPixels 128:128:16
 
 ##########
 
-track 96h_TATAm_No_Flavo_bt40_3
+track 96h_TATAm_No_Flavo_bt34_3
 compositeTrack on
 type bigWig 0 1000
 priority 6
 visibility full
-shortLabel Exp2 96h D-NT2 TATAm No Flavo bt40 3Prime
-longLabel 96h TATAm No Flavo bt40 3Prime
+shortLabel Exp2 96h D-NT2 TATAm No Flavo bt34 3Prime
+longLabel 96h TATAm No Flavo bt34 3Prime
 
-track 96h_TATAm_No_Flavo-bt40_3_FW
-parent 96h_TATAm_No_Flavo_bt40_3
+track 96h_TATAm_No_Flavo-bt34_3_FW
+parent 96h_TATAm_No_Flavo_bt34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-bt40-3prime-FW.bw
-longLabel Exp2 96h TATAm D-NT2 No Flavo >40 3Prime
-shortLabel Exp2 96h TATAm D-NT2 No Flavo >40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-bt34-3prime-FW.bw
+longLabel Exp2 96h TATAm D-NT2 No Flavo >34 3Prime
+shortLabel Exp2 96h TATAm D-NT2 No Flavo >34 3Prime
 negateValues off
 color 199,0,246  
 altColor 199,0,246  
@@ -1828,13 +1828,13 @@ alwaysZero on
 autoScale on
 maxHeightPixels 128:128:16
 
-track 96h_TATAm_No_Flavo_bt40_3_RV
-parent 96h_TATAm_No_Flavo_bt40_3
+track 96h_TATAm_No_Flavo_bt34_3_RV
+parent 96h_TATAm_No_Flavo_bt34_3
 type bigWig 0 1000
 visibility full
-bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-bt40-3prime-RV.bw
-longLabel Exp2 96h TATAm D-NT2 No Flavo >40 3Prime
-shortLabel Exp2 96h TATAm D-NT2 No Flavo >40 3Prime
+bigDataUrl https://raw.githubusercontent.com/meierjl/TATAm/master/FJ616285.1/PRO-Seq-D-NT2-96h-NoFlavo-Fragments/D-NT2-TATAm-96h-No-Flavo-bt34-3prime-RV.bw
+longLabel Exp2 96h TATAm D-NT2 No Flavo >34 3Prime
+shortLabel Exp2 96h TATAm D-NT2 No Flavo >34 3Prime
 negateValues on
 color 199,0,246  
 altColor 199,0,246  
